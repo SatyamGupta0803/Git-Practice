@@ -5,5 +5,6 @@ public class Main
         System.out.println("Learning Git!");
         System.out.println("My first commit!");
         System.out.println("Login feature added!");
+        System.out.println("Successfully connected to GitHub...");
     }
 }
